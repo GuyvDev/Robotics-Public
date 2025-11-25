@@ -1,0 +1,145 @@
+Start (pixels): [94, 113, 0.0]
+Goal (pixels): [218, 28, 0.0]
+
+--- Starting Run 1/10 ---
+KINORRT Iteration: 1000/10000
+KINORRT Iteration: 2000/10000
+KINORRT Iteration: 3000/10000
+KINORRT Iteration: 4000/10000
+KINORRT Iteration: 5000/10000
+KINORRT Iteration: 6000/10000
+KINORRT Iteration: 7000/10000
+KINORRT Iteration: 8000/10000
+KINORRT Iteration: 9000/10000
+KINORRT Iteration: 10000/10000
+Failed to find a path to the goal within max_itr.
+Run 1: Path not found. Time: 28.40s
+
+--- Starting Run 2/10 ---
+KINORRT Iteration: 1000/10000
+KINORRT Iteration: 2000/10000
+KINORRT Iteration: 3000/10000
+KINORRT Iteration: 4000/10000
+KINORRT Iteration: 5000/10000
+KINORRT Iteration: 6000/10000
+KINORRT Iteration: 7000/10000
+Goal reached at iteration 7301 with new_state_idx 1737
+Run 2: Path found at iteration 7301 with cost 52.33 m, Time: 19.52s
+Plotting tree and path for successful run 2...
+
+--- Starting Run 3/10 ---
+KINORRT Iteration: 1000/10000
+KINORRT Iteration: 2000/10000
+KINORRT Iteration: 3000/10000
+KINORRT Iteration: 4000/10000
+KINORRT Iteration: 5000/10000
+KINORRT Iteration: 6000/10000
+KINORRT Iteration: 7000/10000
+KINORRT Iteration: 8000/10000
+KINORRT Iteration: 9000/10000
+KINORRT Iteration: 10000/10000
+Failed to find a path to the goal within max_itr.
+Run 3: Path not found. Time: 32.90s
+
+--- Starting Run 4/10 ---
+KINORRT Iteration: 1000/10000
+KINORRT Iteration: 2000/10000
+KINORRT Iteration: 3000/10000
+KINORRT Iteration: 4000/10000
+KINORRT Iteration: 5000/10000
+Goal reached at iteration 5221 with new_state_idx 1265
+Run 4: Path found at iteration 5221 with cost 39.18 m, Time: 10.67s
+Plotting tree and path for successful run 4...
+
+--- Starting Run 5/10 ---
+KINORRT Iteration: 1000/10000
+KINORRT Iteration: 2000/10000
+KINORRT Iteration: 3000/10000
+KINORRT Iteration: 4000/10000
+KINORRT Iteration: 5000/10000
+KINORRT Iteration: 6000/10000
+KINORRT Iteration: 7000/10000
+KINORRT Iteration: 8000/10000
+Goal reached at iteration 8569 with new_state_idx 2163
+Run 5: Path found at iteration 8569 with cost 45.23 m, Time: 27.46s
+Plotting tree and path for successful run 5...
+
+--- Starting Run 6/10 ---
+KINORRT Iteration: 1000/10000
+KINORRT Iteration: 2000/10000
+KINORRT Iteration: 3000/10000
+KINORRT Iteration: 4000/10000
+Goal reached at iteration 4036 with new_state_idx 666
+Run 6: Path found at iteration 4036 with cost 38.28 m, Time: 3.27s
+Plotting tree and path for successful run 6...
+
+--- Starting Run 7/10 ---
+KINORRT Iteration: 1000/10000
+KINORRT Iteration: 2000/10000
+KINORRT Iteration: 3000/10000
+Goal reached at iteration 3568 with new_state_idx 851
+Run 7: Path found at iteration 3568 with cost 41.19 m, Time: 4.64s
+Plotting tree and path for successful run 7...
+
+--- Starting Run 8/10 ---
+KINORRT Iteration: 1000/10000
+KINORRT Iteration: 2000/10000
+KINORRT Iteration: 3000/10000
+KINORRT Iteration: 4000/10000
+KINORRT Iteration: 5000/10000
+KINORRT Iteration: 6000/10000
+KINORRT Iteration: 7000/10000
+KINORRT Iteration: 8000/10000
+KINORRT Iteration: 9000/10000
+KINORRT Iteration: 10000/10000
+Failed to find a path to the goal within max_itr.
+Run 8: Path not found. Time: 46.79s
+
+--- Starting Run 9/10 ---
+KINORRT Iteration: 1000/10000
+KINORRT Iteration: 2000/10000
+KINORRT Iteration: 3000/10000
+KINORRT Iteration: 4000/10000
+KINORRT Iteration: 5000/10000
+KINORRT Iteration: 6000/10000
+KINORRT Iteration: 7000/10000
+KINORRT Iteration: 8000/10000
+KINORRT Iteration: 9000/10000
+KINORRT Iteration: 10000/10000
+Failed to find a path to the goal within max_itr.
+Run 9: Path not found. Time: 39.35s
+
+--- Starting Run 10/10 ---
+KINORRT Iteration: 1000/10000
+KINORRT Iteration: 2000/10000
+Goal reached at iteration 2950 with new_state_idx 835
+Run 10: Path found at iteration 2950 with cost 43.59 m, Time: 4.61s
+Plotting tree and path for successful run 10...
+
+--- KINORRT Experiment Results (max_itr = 10000) ---
+Run | Iteration Path Found | Cost (meters) | Time (s)
+-----------------------------------------------------
+1   | Not Found            | -             | 28.40
+2   | 7301                 | 52.33         | 19.52
+3   | Not Found            | -             | 32.90
+4   | 5221                 | 39.18         | 10.67
+5   | 8569                 | 45.23         | 27.46
+6   | 4036                 | 38.28         | 3.27
+7   | 3568                 | 41.19         | 4.64
+8   | Not Found            | -             | 46.79
+9   | Not Found            | -             | 39.35
+10  | 2950                 | 43.59         | 4.61
+
+--- Explanation of Results ---
+Variability in KINORRT performance is expected due to its probabilistic nature...
+
+Best path was from Run 6 at iteration 4036 with cost: 38.28 meters.
+Original dense meter path had 1814 points.
+Filtered meter path for saving has 849 points.
+Filtered best path (in meters) saved to 'kino_rrt_best_path_meter.npy'
+
+Plotting the overall best path (using its original dense pixel data for overlay)...
+Plot of the overall best path saved to 'kino_rrt_overall_best_path.png'
+
+
+average tracking error 0.14295226814866988
